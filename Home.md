@@ -1,6 +1,6 @@
 Welcome to the A.Subiros and J.Aranzabal wiki!
 
-[Gallery](https://github.com/AnnaSubiros/Asubiros/wiki/Gallery)
+[Components](https://github.com/AnnaSubiros/Asubiros/wiki/1.-Components)
 
 We are going to share our project with you. Our is a drinking game. This are the steps you have to do to start playing.
 ![](https://github.com/AnnaSubiros/Asubiros/blob/master/Choo.jpg)
