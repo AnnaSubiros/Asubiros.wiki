@@ -10,7 +10,6 @@ Welcome to the A.Subiros and J.Aranzabal wiki!
 
 [Reflection](https://github.com/AnnaSubiros/Asubiros/wiki/5.-Reflection)
 
-![](https://github.com/AnnaSubiros/Asubiros/blob/master/CIRCUIT_JoneAranzabal_AnnaSubiros.jpg)
 We are going to share our project with you. Our is a drinking game. This are the steps you have to do to start playing:
 
 1. First of all you have to choose how many players you are. You can see it on the screen of the computer. You'll have 10s to choose the number of users. You have a maximum of 6 players and after a while you might see how many players you have configurated.
